@@ -1,0 +1,16 @@
+fastapi==0.165.0
+uvicorn==0.54.0
+anthropic
+openai
+google-generativeai
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+websockets
+cryptography
+aiosqlite
+httpx
+python-jose[cryptography]
+pywin32
+ezdxf
+Pillow
